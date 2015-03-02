@@ -17,7 +17,23 @@
 
 ```
 {
-    "Id": "sinmetal3",
+    "Id": "sinmetal",
+    "Name": "sinmetal支部",
+    "Url": "http://sinmetal.org",
+    "CreatedAt": "2015-03-02T14:46:36.462897076Z",
+    "UpdatedAt": "2015-03-02T14:46:36.462897076Z"
+}
+```
+
+## GET
+
+* Url : /api/1/organization/:id
+  * :id : Organization.Id | example : sinmetal
+* response code 200
+
+```
+{
+    "Id": "sinmetal",
     "Name": "sinmetal支部",
     "Url": "http://sinmetal.org",
     "CreatedAt": "2015-03-02T14:46:36.462897076Z",
