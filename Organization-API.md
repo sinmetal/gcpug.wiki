@@ -17,11 +17,11 @@
 
 ```
 {
-    "Id": "sinmetal",
-    "Name": "sinmetal支部",
-    "Url": "http://sinmetal.org",
-    "CreatedAt": "2015-03-02T14:46:36.462897076Z",
-    "UpdatedAt": "2015-03-02T14:46:36.462897076Z"
+    "id": "sinmetal",
+    "name": "sinmetal支部",
+    "url": "http://sinmetal.org",
+    "createdAt": "2015-03-10T11:34:10.297819305Z",
+    "updatedAt": "2015-03-10T11:34:10.297819305Z"
 }
 ```
 
@@ -33,11 +33,11 @@
 
 ```
 {
-    "Id": "sinmetal",
-    "Name": "sinmetal支部",
-    "Url": "http://sinmetal.org",
-    "CreatedAt": "2015-03-02T14:46:36.462897076Z",
-    "UpdatedAt": "2015-03-02T14:46:36.462897076Z"
+    "id": "sinmetal",
+    "name": "sinmetal支部",
+    "url": "http://sinmetal.org",
+    "createdAt": "2015-03-10T11:34:10.297819305Z",
+    "updatedAt": "2015-03-10T11:34:10.297819305Z"
 }
 ```
 
@@ -49,11 +49,11 @@
 ```
 [
     {
-        "Id": "sinmetal",
-        "Name": "sinmetal支部",
-        "Url": "http://sinmetal.org",
-        "CreatedAt": "2015-03-05T03:58:09.141481Z",
-        "UpdatedAt": "2015-03-05T03:58:09.141481Z"
+        "id": "sinmetal",
+        "name": "sinmetal支部",
+        "url": "http://sinmetal.org",
+        "createdAt": "2015-03-10T11:33:52.658702Z",
+        "updatedAt": "2015-03-10T11:33:52.658702Z"
     }
 ]
 ```
